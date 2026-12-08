@@ -1,0 +1,4 @@
+group,scene,mode,re,im,cx,cy,span,width,height,n,engine,palette,different_steps,different_labels
+E,overview,mandelbrot,0,0,-0.6,0,3.6,640,360,300,fast,tide,0,0
+E,coast,mandelbrot,0,0,-0.745,0.115,0.015,640,360,300,fast,tide,0,0
+E,interior,mandelbrot,0,0,-1,0,0.32,640,360,300,fast,tide,0,0

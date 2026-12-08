@@ -1,0 +1,6 @@
+/build*/
+/info_files*/
+__pycache__/
+.DS_Store
+*.ppm
+*.pyc
