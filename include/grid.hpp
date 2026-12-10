@@ -6,7 +6,7 @@
 
 // The size limit also bounds all row offsets on 32-bit platforms.
 inline std::size_t cellCount(int width, int height) {
-    if (width <= 0 || height <= 0 || width > 32000000 / height)
+    if (width <= 0 || height <= 0 || width > 200000000 / height)
         throw std::invalid_argument("Размер сетки должен быть от 1 до 32 млн пикселей");
     return static_cast<std::size_t>(width) * height;
 }
