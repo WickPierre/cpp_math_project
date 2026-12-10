@@ -1,5 +1,6 @@
 #pragma once
 #include <complex>
+
 using Complex = std::complex<double>;
 constexpr int unresolved = -1;
 Complex nextPoint(Complex z, Complex c);
